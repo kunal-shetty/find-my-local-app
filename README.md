@@ -100,7 +100,7 @@ data/
 ### **Installation**
 
 ```bash
-git clone https://github.com/kunal-shetty/FindMyLocal-App.git
+git clone https://github.com/kunal-shetty/find-my-local-app.git
 cd findmylocal-app
 npm install
 ```
